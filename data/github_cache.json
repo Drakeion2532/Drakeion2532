@@ -1,19 +1,17 @@
 {
- "public_repos": 20,
+ "public_repos": 19,
  "followers": 0,
- "last_push": "2026-12-20",
+ "last_push": "2026-12-22",
  "languages": {
-  "Python": 443255,
-  "HTML": 469896,
-  "CSS": 141200,
+  "Python": 444659,
+  "HTML": 442487,
+  "CSS": 143917,
   "C": 65561,
   "Makefile": 1899,
   "C++": 42349,
-  "Shell": 2129,
-  "JavaScript": 591587,
-  "Kotlin": 434450,
-  "TypeScript": 8058,
-  "Swift": 6944,
+  "Shell": 2152,
+  "JavaScript": 552623,
+  "Kotlin": 96971,
   "Dockerfile": 389,
   "PowerShell": 4835
  }
